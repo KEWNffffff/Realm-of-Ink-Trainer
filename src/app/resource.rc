@@ -1,0 +1,32 @@
+#include <windows.h>
+
+1 RT_MANIFEST "app.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,1,0,0
+ PRODUCTVERSION 1,1,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "Realm of Ink Standalone Trainer"
+            VALUE "FileDescription", "Realm of Ink Lock HP Trainer / 墨境 (Realm of Ink) 锁血修改器"
+            VALUE "FileVersion", "1.1.0.0"
+            VALUE "InternalName", "RealmOfInk_LockHP_Trainer"
+            VALUE "LegalCopyright", "Offline Single-Player Use Only"
+            VALUE "OriginalFilename", "Realm of Ink Lock HP Trainer.exe"
+            VALUE "ProductName", "Realm of Ink Lock HP Trainer"
+            VALUE "ProductVersion", "1.1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END

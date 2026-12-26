@@ -1,0 +1,20 @@
+# Build artifacts and compiled binaries (release executables are published via GitHub Releases)
+build/
+*.exe
+*.dll
+*.res
+*.o
+*.obj
+*.pdb
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE / OS files
+.vscode/
+.vs/
+*.user
+Thumbs.db
+.DS_Store
